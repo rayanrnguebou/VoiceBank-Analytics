@@ -1,7 +1,7 @@
 # VoiceBank Analytics — API (versions testées, Python 3.12)
 fastapi==0.162.0
 uvicorn[standard]==0.54.0
-SQLAlchemy==2.1.6
+SQLAlchemy==2.1.9
 psycopg2-binary==2.9.13
 pandas==3.0.6
 numpy==2.5.4
